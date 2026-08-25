@@ -10,7 +10,7 @@ ssh-keygen -t ed25519 -C "your-email@example.com"
 //Copy the public key
 Get-Content $env:USERPROFILE\.ssh\id_ed25519.pub
 
-//and the key is: ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIPSqr2Su31v6zcbA2wfyO6drGWQ0NTF5AGvkgpThL+v3 Lucian.Ralea@stud.sundsgarden.se
+//and the key is: ssh-..
 Add this key to Github in the settings menu.
 
 //after successful authentication
