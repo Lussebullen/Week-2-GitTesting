@@ -3,3 +3,23 @@ git branch -m master main
 
 //prepare/connect an existing local repo to a repo created on github
 git remote add origin https://github.com/lussebullen/Week-2-GitTesting.git
+
+//generate an SSH key (do this in PowerShell - Press Win-key and type powershell to run it)
+ssh-keygen -t ed25519 -C "your-email@example.com"
+
+//Copy the public key
+Get-Content $env:USERPROFILE\.ssh\id_ed25519.pub
+
+//and the key is: ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIPSqr2Su31v6zcbA2wfyO6drGWQ0NTF5AGvkgpThL+v3 Lucian.Ralea@stud.sundsgarden.se
+Add this key to Github in the settings menu.
+
+//after successful authentication
+git remote set-url origin git@github.com:YOUR-USERNAME/YOUR-REPOSITORY.git
+git remote -v
+
+//I could not do a push because some conflict so I needed to rebase first
+git status
+git pull --no-rebase origin main
+
+//then I could do it
+git push -u origin main
