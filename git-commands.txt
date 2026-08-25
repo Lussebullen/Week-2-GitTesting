@@ -23,3 +23,9 @@ git pull --no-rebase origin main
 
 //then I could do it
 git push -u origin main
+
+// if stil not working due to "unrelated history" run this in PowerShell (from the project folder):
+git status
+git pull --no-rebase origin main --allow-unrelated-histories
+
+//now the push should work as expected
