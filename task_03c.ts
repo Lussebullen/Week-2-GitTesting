@@ -42,7 +42,7 @@ function getMoviesByGenre(movies: Movie[], genre: string): string[] {
     return movies.filter(movie => movie.genres.includes(genre)).map(movie => movie.title);
 }
 
-//Action genre
+//Action genre movies
 console.log(`Action movies: ${getMoviesByGenre(movies, "Action").join(", ")}` );
-//Drama genre
+//Drama genre movies
 console.log(`Drama movies: ${getMoviesByGenre(movies, "Drama").join(", ")}` );
