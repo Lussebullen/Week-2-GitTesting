@@ -3,8 +3,8 @@ const swapFirstTwoElements = <T>(arr: T[]): T[] => {
     if (arr.length < 2) {
         return arr;
     }
-    //Set the flag "noUncheckedIndexedAccess" to false in tsconfig.json to avoidcompile time errors
-    let temp = arr[1];
+    //Set the flag "noUncheckedIndexedAccess": false in tsconfig.json to avoidcompile time errors
+    let temp: T = arr[1];
     arr[1] = arr[0];
     arr[0] = temp;
         return arr;
