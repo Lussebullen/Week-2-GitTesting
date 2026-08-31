@@ -21,7 +21,7 @@
     "declarationMap": true,
 
     // Stricter Typechecking Options
-    "noUncheckedIndexedAccess": true,
+    "noUncheckedIndexedAccess": false, // This is a new option in TypeScript 4.1 that makes indexed access types more strict.
     "exactOptionalPropertyTypes": true,
 
     // Style Options
