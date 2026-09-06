@@ -1,9 +1,9 @@
 type greetUser = (message: string) => void;
 
-const callingFunction = (input: greetUser): void => {   
+const callingFunction = (cb: greetUser): void => {   
 console.log("Preparing to greet the user...");
 setTimeout(() => {
-    input("Hello, user! (from callback function)");    
+    cb("Hello, user! (from callback function)");    
 }
 , 2000);
 }
